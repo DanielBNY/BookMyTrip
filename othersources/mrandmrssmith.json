@@ -1,0 +1,1274 @@
+[
+  {
+    "name": "Finca Valentina",
+    "city": "Salta",
+    "country": "Argentina",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Pulitzer Buenos Aires",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "1888 Hotel",
+    "city": "Sydney",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Emirates Wolgan Valley Resort & Spa",
+    "city": "Wolgan Valley",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Essence Peregian Beach",
+    "city": "Peregian Beach",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Halcyon House",
+    "city": "Cabarita Beach",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Qualia",
+    "city": "Hamilton Island",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Saffire Freycinet",
+    "city": "Coles Bay",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Sal Salis Ningaloo Reef",
+    "city": "Ningaloo",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Southern Ocean Lodge",
+    "city": "Kangaroo Island",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Old Clare Hotel",
+    "city": "Sydney",
+    "country": "Australia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Eriro",
+    "city": "Ehrwald",
+    "country": "Austria",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Blancaneaux Lodge",
+    "city": "Cayo",
+    "country": "Belize",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Matachica Resort & Spa",
+    "city": "Ambergris Caye",
+    "country": "Belize",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Loren at Pink Beach",
+    "city": "Tucker's Town",
+    "country": "Bermuda",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Bhutan Spirit Sanctuary",
+    "city": "Paro",
+    "country": "Bhutan",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Uxua Casa Hotel & Spa",
+    "city": "Trancoso",
+    "country": "Brazil",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Hideout",
+    "city": "Jost Van Dyke",
+    "country": "British Virgin Islands",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Shinta Mani Wild",
+    "city": "Kampong Seila",
+    "country": "Cambodia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Song Saa Private Island",
+    "city": "Koh Rong",
+    "country": "Cambodia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Fogo Island Inn",
+    "city": "Fogo Island",
+    "country": "Canada",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hôtel Saint-Paul",
+    "city": "Montreal",
+    "country": "Canada",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Drake",
+    "city": "Toronto",
+    "country": "Canada",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Awasi Patagonia",
+    "city": "Torres del Paine",
+    "country": "Chile",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Tierra Patagonia Hotel & Spa",
+    "city": "Torres del Paine",
+    "country": "Chile",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cannúa Lodge",
+    "city": "Marinilla",
+    "country": "Colombia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Aguas Claras Hotel",
+    "city": "Puerto Viejo",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Amor Arenal",
+    "city": "La Fortuna",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Casa Chameleon Las Catalinas",
+    "city": "Las Catalinas",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "El Silencio Lodge & Spa",
+    "city": "Bajos del Toro",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hacienda AltaGracia, Auberge Resorts Collection",
+    "city": "Pérez Zeledón",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Kurá Boutique Hotel",
+    "city": "Uvita",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Lapa Ríos Lodge",
+    "city": "Osa Peninsula",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Mother Earth Luxury Boutique Hotel",
+    "city": "Tamarindo",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Nantipa Hotel",
+    "city": "Santa Teresa",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ocio Villas by Casa Chameleon",
+    "city": "Santa Teresa",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Origins Lodge",
+    "city": "Bijagua",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Oxygen Jungle Villas",
+    "city": "Uvita",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Pacuare Lodge",
+    "city": "Pacuare",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Río Perdido Hotel and Thermal River",
+    "city": "Guanacaste",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Sendero Hotel",
+    "city": "Nosara",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Silvestre Nosara",
+    "city": "Nosara",
+    "country": "Costa Rica",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Meneghetti Wine Hotel & Winery",
+    "city": "Istria",
+    "country": "Croatia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Chedi El Gouna",
+    "city": "El Gouna",
+    "country": "Egypt",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Arctic Treehouse Hotel",
+    "city": "Rovaniemi",
+    "country": "Finland",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Royal Davui Island Resort",
+    "city": "Beqa Lagoon",
+    "country": "Fiji",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Jean-Michel Cousteau Resort",
+    "city": "Vanua Levu",
+    "country": "Fiji",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cap Estel",
+    "city": "Èze",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Château de Bagnols",
+    "city": "Bagnols",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Château les Merles",
+    "city": "Mouleydier",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Château St Pierre de Serjac",
+    "city": "Puissalicon",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hôtel Wallace",
+    "city": "Paris",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "La Bastide de Moustiers",
+    "city": "Moustiers-Sainte-Marie",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Le Fitz Roy",
+    "city": "Val Thorens",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Le Royal Monceau Raffles Paris",
+    "city": "Paris",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Les Dames du Panthéon",
+    "city": "Paris",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Les Sources de Caudalie",
+    "city": "Martillac",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Lily of the Valley",
+    "city": "La Croix-Valmer",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Muse Saint-Tropez",
+    "city": "Ramatuelle",
+    "country": "France",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Abaton Island Resort & Spa",
+    "city": "Hersonissos",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Amirandes",
+    "city": "Heraklion",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Bill & Coo",
+    "city": "Mykonos",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Casa Cook Rhodes",
+    "city": "Rhodes",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ekies All Senses Resort",
+    "city": "Halkidiki",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Grace Hotel Santorini",
+    "city": "Santorini",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Grand Forest Metsovo",
+    "city": "Metsovo",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Iconic Santorini",
+    "city": "Santorini",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ios Grand Pool Suite",
+    "city": "Ios",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Kapsaliana Village Hotel",
+    "city": "Rethymnon",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "My Mykonos Hotel",
+    "city": "Mykonos",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Numo Ierapetra Beach Resort",
+    "city": "Ierapetra",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Santorini Sky",
+    "city": "Santorini",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Serenissima Boutique Hotel",
+    "city": "Chania",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Rooster",
+    "city": "Antiparos",
+    "country": "Greece",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ibagari Boutique Hotel",
+    "city": "Roatán",
+    "country": "Honduras",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Brody House",
+    "city": "Budapest",
+    "country": "Hungary",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Kvosin Hotel",
+    "city": "Reykjavík",
+    "country": "Iceland",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Retreat at Blue Lagoon",
+    "city": "Grindavík",
+    "country": "Iceland",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "28 Kothi",
+    "city": "Jaipur",
+    "country": "India",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Dera Amer",
+    "city": "Jaipur",
+    "country": "India",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Samode Palace",
+    "city": "Jaipur",
+    "country": "India",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Samode Safari Lodge",
+    "city": "Bandhavgarh",
+    "country": "India",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "SwaSwara",
+    "city": "Gokarna",
+    "country": "India",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Kumaon",
+    "city": "Almora",
+    "country": "India",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Alila Villas Soori",
+    "city": "Bali",
+    "country": "Indonesia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Alila Villas Uluwatu",
+    "city": "Bali",
+    "country": "Indonesia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Como Shambhala Estate",
+    "city": "Bali",
+    "country": "Indonesia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Aman Venice",
+    "city": "Venice",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Bellevue Syrene",
+    "city": "Sorrento",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Borgo Egnazia",
+    "city": "Savelletri di Fasano",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Capri Tiberio Palace",
+    "city": "Capri",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Casa Angelina",
+    "city": "Praiano",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Castello di Casole",
+    "city": "Casole d'Elsa",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Castiglion del Bosco",
+    "city": "Montalcino",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Continentale",
+    "city": "Florence",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Grand Hotel Tremezzo",
+    "city": "Tremezzo",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "L'Albereta",
+    "city": "Erbusco",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Marina Piccola 73",
+    "city": "Sorrento",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Masseria Cervarolo",
+    "city": "Ostuni",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Miramalfi",
+    "city": "Amalfi",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Monastero Santa Rosa",
+    "city": "Conca dei Marini",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Monteverdi",
+    "city": "Castiglioncello del Trinoro",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Palazzo Margherita",
+    "city": "Bernalda",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Portrait Firenze",
+    "city": "Florence",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Sextantio Albergo Diffuso",
+    "city": "Santo Stefano di Sessanio",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Susafa",
+    "city": "Polizzi Generosa",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Nerva Boutique Hotel",
+    "city": "Rome",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Villa Arcadio",
+    "city": "Salò",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Villa Cora",
+    "city": "Florence",
+    "country": "Italy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Amanemu",
+    "city": "Shima",
+    "country": "Japan",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Mahali Mzuri",
+    "city": "Maasai Mara",
+    "country": "Kenya",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Datai Langkawi",
+    "city": "Langkawi",
+    "country": "Malaysia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Casa las Tortugas",
+    "city": "Isla Holbox",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Casa No Name",
+    "city": "San Miguel de Allende",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Coqui Coqui Coba",
+    "city": "Coba",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Coqui Coqui Tulum",
+    "city": "Tulum",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cuixmala",
+    "city": "Costalegre",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Habitas Tulum",
+    "city": "Tulum",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Esencia",
+    "city": "Xpu-Ha",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Rodavento",
+    "city": "Valle de Bravo",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Nest Tulum",
+    "city": "Tulum",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Olas Tulum",
+    "city": "Tulum",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Sanará Tulum",
+    "city": "Tulum",
+    "country": "Mexico",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Chedi Luštica Bay",
+    "city": "Luštica Bay",
+    "country": "Montenegro",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Dar One",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "El Fenn",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "La Mamounia",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Kisawa Sanctuary",
+    "city": "Benguerra Island",
+    "country": "Mozambique",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Wa Ale Island Resort",
+    "city": "Kawthaung",
+    "country": "Myanmar",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Zannier Hotels Sonop",
+    "city": "Karas",
+    "country": "Namibia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Eagles Nest",
+    "city": "Bay of Islands",
+    "country": "New Zealand",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Matakauri Lodge",
+    "city": "Queenstown",
+    "country": "New Zealand",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Morgan's Rock Hacienda and Ecolodge",
+    "city": "San Juan del Sur",
+    "country": "Nicaragua",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Areias do Seixo",
+    "city": "Santa Cruz",
+    "country": "Portugal",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Fazenda Nova Country House",
+    "city": "Algarve",
+    "country": "Portugal",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Hotel",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Six Senses Douro Valley",
+    "city": "Lamego",
+    "country": "Portugal",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Vila Foz Hotel & Spa",
+    "city": "Porto",
+    "country": "Portugal",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hôtel Le Toiny",
+    "city": "Toiny",
+    "country": "Saint Barthélemy",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Boucan by Hotel Chocolat",
+    "city": "Soufrière",
+    "country": "Saint Lucia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Rabot Hotel from Hotel Chocolat",
+    "city": "Soufrière",
+    "country": "Saint Lucia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Bohinj",
+    "city": "Bohinj",
+    "country": "Slovenia",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Delaire Graff Estate",
+    "city": "Stellenbosch",
+    "country": "South Africa",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Leeu Estates",
+    "city": "Franschhoek",
+    "country": "South Africa",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Leeu House",
+    "city": "Franschhoek",
+    "country": "South Africa",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Outpost",
+    "city": "Pafuri",
+    "country": "South Africa",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Tsala Treetop Lodge",
+    "city": "Plettenberg Bay",
+    "country": "South Africa",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ulusaba Private Game Reserve",
+    "city": "Sabi Sands",
+    "country": "South Africa",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "ABaC Restaurant & Hotel",
+    "city": "Barcelona",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Can Bordoy Grand House & Garden",
+    "city": "Palma",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hospes Palacio del Bailío",
+    "city": "Córdoba",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Can Mostatxins",
+    "city": "Palma",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Cappuccino",
+    "city": "Palma",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Hotel Pulitzer",
+    "city": "Barcelona",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Murmuri Barcelona",
+    "city": "Barcelona",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ocean Drive Sevilla",
+    "city": "Seville",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ohla Hotel",
+    "city": "Barcelona",
+    "country": "Spain",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Gal Oya Lodge",
+    "city": "Gal Oya National Park",
+    "country": "Sri Lanka",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Kalundewa Retreat",
+    "city": "Dambulla",
+    "country": "Sri Lanka",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Santani Wellness Resort & Spa",
+    "city": "Kandy",
+    "country": "Sri Lanka",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Tri Lanka",
+    "city": "Ahangama",
+    "country": "Sri Lanka",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Treehotel",
+    "city": "Harads",
+    "country": "Sweden",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Valsana Hotel",
+    "city": "Arosa",
+    "country": "Switzerland",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Aurari Camp",
+    "city": "Serengeti",
+    "country": "Tanzania",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cherero Camp",
+    "city": "Serengeti",
+    "country": "Tanzania",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Zanzibar White Sand Luxury Villas",
+    "city": "Zanzibar",
+    "country": "Tanzania",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Aava Resort & Spa",
+    "city": "Khanom",
+    "country": "Thailand",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cape Kudu Hotel",
+    "city": "Koh Yao Noi",
+    "country": "Thailand",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Keemala",
+    "city": "Phuket",
+    "country": "Thailand",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "One&Only The Palm",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cliveden House",
+    "city": "Berkshire",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cowley Manor Experimental",
+    "city": "Cotswolds",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Dormy House",
+    "city": "Broadway",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Eckington Manor",
+    "city": "Eckington",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Estelle Manor",
+    "city": "Oxfordshire",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Grantley Hall",
+    "city": "Yorkshire",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ham Yard Hotel",
+    "city": "London",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Lime Wood",
+    "city": "Hampshire",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "No. 131",
+    "city": "Cheltenham",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "No. 42 by Guesthouse",
+    "city": "Margate",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Shoreditch Rooms",
+    "city": "London",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Bull & Last",
+    "city": "London",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Close",
+    "city": "Tetbury",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Crab & Lobster",
+    "city": "West Sussex",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Drawing Room",
+    "city": "Builth Wells",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The London Edition",
+    "city": "London",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Pig",
+    "city": "Brockenhurst",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Pig on the Beach",
+    "city": "Studland",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Portobello Hotel",
+    "city": "London",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Tuddenham Mill",
+    "city": "Tuddenham",
+    "country": "United Kingdom",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "11 Howard",
+    "city": "New York",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Ace Hotel Downtown Los Angeles",
+    "city": "Los Angeles",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Anvil Hotel",
+    "city": "Jackson Hole",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Bluebird Talta Lodge",
+    "city": "Stowe",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Callicoon Hills",
+    "city": "Callicoon",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Cambria Beach Lodge",
+    "city": "Cambria",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Casa Morada",
+    "city": "Islamorada",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Dunton Town House",
+    "city": "Telluride",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Life House, Berkshires",
+    "city": "Lenox",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Post Ranch Inn",
+    "city": "Big Sur",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "San Luis Creek Lodge",
+    "city": "San Luis Obispo",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Sands Hotel and Spa",
+    "city": "Palm Springs",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Edgartown Inn",
+    "city": "Edgartown",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Inns of Aurora",
+    "city": "Aurora",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The NoMad Hotel",
+    "city": "New York",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "The Standard, High Line",
+    "city": "New York",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Under Canvas Zion",
+    "city": "Virgin",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Viceroy New York",
+    "city": "New York",
+    "country": "United States",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Fusion Maia Resort",
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Six Senses Con Dao",
+    "city": "Con Dao",
+    "country": "Vietnam",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Six Senses Ninh Van Bay",
+    "city": "Nha Trang",
+    "country": "Vietnam",
+    "curated_by": "mrandmrssmith"
+  },
+  {
+    "name": "Zannier Hotels Bãi San Hô",
+    "city": "Phu Yen",
+    "country": "Vietnam",
+    "curated_by": "mrandmrssmith"
+  }
+]
